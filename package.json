@@ -1,0 +1,20 @@
+{
+  "name": "master-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^7.3.2",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "multiple-cucumber-html-reporter": "^4.7.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
